@@ -45,8 +45,11 @@ export const nightNoteStandFmUrl =
   'https://stand.fm/channels/6a15aaac5a8c4d39c49a0dca';
 export const contactGoogleFormUrl = 'https://forms.gle/fvHkjYuSExq6EvUr9';
 export const timeTicketUrl = 'https://www.timeticket.jp/items/192937/';
-export const inkdoseUrl = 'https://inkdoses.com/';
+// Links to tokku's other sites carry utm_source, utm_medium and utm_campaign, so
+// that GA4 there reports where the visit came from.
+export const inkdoseUrl =
+  'https://inkdoses.com/?utm_source=portfolio&utm_medium=referral&utm_campaign=profile';
 export const lineSummaryLpUrl =
-  'https://labs.tokku-tech.dev/line-summary?utm_source=portfolio';
+  'https://labs.tokku-tech.dev/line-summary?utm_source=portfolio&utm_medium=referral&utm_campaign=line-summary';
 export const securityShindanUrl =
-  'https://play.tokku-tech.dev/security-shindan/?utm_source=portfolio';
+  'https://play.tokku-tech.dev/security-shindan/?utm_source=portfolio&utm_medium=referral&utm_campaign=security-shindan';
